@@ -1,0 +1,15 @@
+Builder brief — Make the best card game (best-card-game-20261218-0000).
+
+Bounty: $100 USDC, top 50 places paid, entries close 2026-12-19T00:00:00Z,
+results due 2027-01-03. Free entry. Deliverables: public GitHub repo,
+commit sha, transcript bundle, LICENSE, main.ts, .makefun/owner.json.
+
+Build a complete, original, playable card game as static files under game/
+(no build step, no network), judged from screenshots plus a source outline:
+title screen, a table with both hands, readable card values and suits, a
+visible life total, and win and loss screens. main.ts copies game/ and
+screenshots/ to /output and writes dossier.json with the kit library.
+Target a paid top-50 place, not mere completeness: readable opponent
+intent, decisions every hand, suit combinations, polish and legibility.
+Write every file fresh in this session, at least two messages per file,
+bundle the transcript, run check, and submit before the deadline.
